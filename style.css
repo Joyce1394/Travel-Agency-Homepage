@@ -1,0 +1,87 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", sans-serif;
+}
+
+:root {
+  /* colors */
+  /* Backgrounds */
+  --background-color: #f8f5ef;
+  --surface-color: #f1eadf;
+  --card-color: #ffffff;
+
+  /* Text */
+  --text-ink-primary: #2a2521;
+  --text-secondary: #645d57;
+
+  /* Brand */
+  --primary-color: #c86a45;
+  --primary-dark: #9a4c32;
+  --accent-color: #4d6152;
+
+  /* UI */
+  --border-color: #d8d0c3;
+  --muted-color: #ebe7de;
+  --clay-color: #b89779;
+
+  /* Status */
+  --error-color: #d43b35;
+
+  /* spacing */
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+
+  /* Font Families */
+  --ff-heading: "Fraunces", serif;
+  --ff-body: "Inter", sans-serif;
+
+  /* Font Weights */
+  --fw-light: 300;
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+
+  /* Font Sizes */
+  --fs-h1: clamp(3rem, 6vw + 1rem, 5.5rem); /* 48px → 88px */
+  --fs-h2: 3rem; /* 48px */
+  --fs-h3: 2.25rem; /* 36px */
+  --fs-h4: 1.75rem; /* 28px */
+  --fs-h5: 1.5rem; /* 24px */
+  --fs-h6: 1.25rem; /* 20px */
+
+  --fs-lg: 1.125rem; /* 18px */
+  --fs-base: 1rem; /* 16px */
+  --fs-sm: 0.875rem; /* 14px */
+  --fs-xs: 0.75rem; /* 12px */
+
+  /* Line Heights */
+  --lh-body-lg: 32px;
+  --lh-body: 28px;
+  --lh-small: 22px;
+
+  /* Letter Spacing */
+  --ls-tight: -1px;
+  --ls-medium: -0.5px;
+  --ls-normal: 0px;
+  --ls-wide: 0.5px;
+  --ls-caps: 1.5px;
+
+  /* Padding / Spacing */
+  --padding-xs: 0.25rem; /* 4px */
+  --padding-sm: 0.5rem; /* 8px */
+  --padding-md: 1rem; /* 16px */
+  --padding-lg: 1.5rem; /* 24px */
+  --padding-xl: 2rem; /* 32px */
+  --padding-2xl: 3rem; /* 48px */
+  --padding-3xl: 4rem; /* 64px */
+}
