@@ -24,11 +24,13 @@
   --primary-color: #c86a45;
   --primary-dark: #9a4c32;
   --accent-color: #4d6152;
+  --accent-dark: #1c130d;
 
   /* UI */
   --border-color: #d8d0c3;
   --muted-color: #ebe7de;
   --clay-color: #b89779;
+  --border-line-color: #efe7de;
 
   /* Status */
   --error-color: #d43b35;
@@ -58,6 +60,9 @@
   --fs-h4: 1.75rem; /* 28px */
   --fs-h5: 1.5rem; /* 24px */
   --fs-h6: 1.25rem; /* 20px */
+  --fs-h7: 1.125rem; /* 18px */
+  --fs-h8: 1rem; /* 16px */
+  --fs-h9: 0.875rem; /* 14px */
 
   --fs-lg: 1.125rem; /* 18px */
   --fs-base: 1rem; /* 16px */
@@ -84,4 +89,147 @@
   --padding-xl: 2rem; /* 32px */
   --padding-2xl: 3rem; /* 48px */
   --padding-3xl: 4rem; /* 64px */
+
+  /* Border Radius */
+  --radius-sm: 0.25rem; /* 4px */
+  --radius-md: 0.5rem; /* 8px */
+  --radius-lg: 1rem; /* 16px */
+  --radius-xl: 1.5rem; /* 24px */
+  --radius-2xl: 2rem; /* 32px */
+}
+
+.travel-agency {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: start;
+  background-color: var(--background-color);
+}
+
+.hero-section {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: start;
+}
+
+.top-nav {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--padding-lg) var(--padding-2xl);
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background-color: var(--background-color);
+  border-bottom: 2px solid var(--border-line-color);
+}
+
+.logo {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding-right: var(--padding-lg);
+}
+
+.icon-logo span {
+  font-size: 2rem;
+  color: var(--primary-color);
+  margin-right: var(--spacing-sm);
+}
+
+.text-logo h1 {
+  font-family: var(--ff-heading);
+  font-size: var(--fs-h3);
+  font-weight: var(--fw-semibold);
+  color: var(--text-ink-primary);
+}
+
+.top-nav-links {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+
+.top-nav-links a {
+  text-decoration: none;
+  color: var(--text-ink-primary);
+  font-family: var(--ff-body);
+  font-size: var(--fs-lg);
+  font-weight: var(--fw-normal);
+  margin-right: var(--spacing-xl);
+}
+
+.top-right-nav {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  background-color: transparent;
+}
+
+.contact-button {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  margin-right: var(--spacing-lg);
+}
+
+.contact-button span {
+  font-size: 1.5rem;
+  color: var(--text-ink-primary-color);
+  margin-right: var(--spacing-sm);
+  font-weight: var(--fw-normal);
+}
+
+.contact-button p {
+  font-family: var(--ff-body);
+  font-size: var(--fs-lg);
+  font-weight: var(--fw-normal);
+  color: var(--text-ink-primary-color);
+}
+
+.plan-a-trip-button {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--text-ink-primary);
+  color: var(--card-color);
+  border: none;
+  cursor: pointer;
+  padding: var(--padding-sm) var(--padding-md);
+  border-radius: var(--radius-xl);
+}
+
+.plan-a-trip-button:hover {
+  background-color: var(--primary-color);
+}
+
+.plan-a-trip-button span {
+  font-size: 1.5rem;
+  color: var(--card-color);
+  margin-right: var(--spacing-sm);
+  font-weight: var(--fw-normal);
+}
+
+.plan-a-trip-button p {
+  font-family: var(--ff-body);
+  font-size: var(--fs-lg);
+  font-weight: var(--fw-normal);
+  color: var(--card-color);
 }
